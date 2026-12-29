@@ -9,45 +9,45 @@
     </clipPath>
   </defs>
   <g clip-path="url(#bar-clip)">
-      <rect x="25.0" y="55" width="436.2" height="8" fill="#3178c6"/>
-      <rect x="461.2" y="55" width="7.0" height="8" fill="#3572A5"/>
-      <rect x="468.2" y="55" width="1.1" height="8" fill="#f1e05a"/>
-      <rect x="469.2" y="55" width="1.0" height="8" fill="#663399"/>
-      <rect x="470.2" y="55" width="1.0" height="8" fill="#e34c26"/>
-      <rect x="471.2" y="55" width="1.0" height="8" fill="#89e051"/>
-      <rect x="472.2" y="55" width="1.0" height="8" fill="#384d54"/>
-      <rect x="473.2" y="55" width="1.0" height="8" fill="#427819"/>
+      <rect x="25.0" y="55" width="427.0" height="8" fill="#3178c6"/>
+      <rect x="452.0" y="55" width="13.6" height="8" fill="#3572A5"/>
+      <rect x="465.6" y="55" width="2.0" height="8" fill="#A97BFF"/>
+      <rect x="467.5" y="55" width="1.5" height="8" fill="#f1e05a"/>
+      <rect x="469.1" y="55" width="1.0" height="8" fill="#663399"/>
+      <rect x="470.1" y="55" width="1.0" height="8" fill="#e34c26"/>
+      <rect x="471.1" y="55" width="1.0" height="8" fill="#89e051"/>
+      <rect x="472.1" y="55" width="1.0" height="8" fill="#264b99"/>
   </g>
     <g transform="translate(25, 80)">
       <circle cx="5" cy="6" r="5" fill="#3178c6"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">TypeScript 98.0%</text>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">TypeScript 96.0%</text>
     </g>
     <g transform="translate(137, 80)">
       <circle cx="5" cy="6" r="5" fill="#3572A5"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">Python 1.6%</text>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">Python 3.1%</text>
     </g>
     <g transform="translate(249, 80)">
-      <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">JavaScript 0.2%</text>
+      <circle cx="5" cy="6" r="5" fill="#A97BFF"/>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">Kotlin 0.4%</text>
     </g>
     <g transform="translate(361, 80)">
+      <circle cx="5" cy="6" r="5" fill="#f1e05a"/>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">JavaScript 0.3%</text>
+    </g>
+    <g transform="translate(25, 104)">
       <circle cx="5" cy="6" r="5" fill="#663399"/>
       <text x="15" y="10" font-size="11px" fill="#e4a700">CSS 0.1%</text>
     </g>
-    <g transform="translate(25, 104)">
-      <circle cx="5" cy="6" r="5" fill="#e34c26"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">HTML 0.0%</text>
-    </g>
     <g transform="translate(137, 104)">
+      <circle cx="5" cy="6" r="5" fill="#e34c26"/>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">HTML 0.1%</text>
+    </g>
+    <g transform="translate(249, 104)">
       <circle cx="5" cy="6" r="5" fill="#89e051"/>
       <text x="15" y="10" font-size="11px" fill="#e4a700">Shell 0.0%</text>
     </g>
-    <g transform="translate(249, 104)">
-      <circle cx="5" cy="6" r="5" fill="#384d54"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">Dockerfile 0.0%</text>
-    </g>
     <g transform="translate(361, 104)">
-      <circle cx="5" cy="6" r="5" fill="#427819"/>
-      <text x="15" y="10" font-size="11px" fill="#e4a700">Makefile 0.0%</text>
+      <circle cx="5" cy="6" r="5" fill="#264b99"/>
+      <text x="15" y="10" font-size="11px" fill="#e4a700">Inno Setup 0.0%</text>
     </g>
 </svg>
